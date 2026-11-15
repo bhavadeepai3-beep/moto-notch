@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Moto notch</string>
+    <string name="a11y_desc">Draws the invisible touch zone and the notch pill, and detects taps and swipes on the notch. Moto notch never reads screen content.</string>
+</resources>
